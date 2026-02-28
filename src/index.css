@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ff-yellow: #FFB800;
+  --color-ff-dark: #121212;
+  --color-ff-accent: #E63946;
+  
+  --font-display: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-ff-dark text-white font-display;
+  }
+}
+
+.ff-gradient-text {
+  @apply bg-clip-text text-transparent bg-linear-to-r from-ff-yellow to-orange-500;
+}
+
+.ff-card {
+  @apply bg-ff-dark/80 border border-white/10 rounded-xl overflow-hidden hover:border-ff-yellow/50 transition-all duration-300;
+}
+
+.ff-button {
+  @apply px-6 py-2 bg-ff-yellow text-black font-bold rounded-sm hover:bg-ff-yellow/90 active:scale-95 transition-all uppercase tracking-wider;
+}
